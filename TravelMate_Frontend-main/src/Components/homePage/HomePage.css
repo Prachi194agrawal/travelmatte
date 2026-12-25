@@ -1,0 +1,8 @@
+/* Home page frame. The form and the inspiration panel are styled in TextBox.css. */
+.home {
+  padding-top: 4px;
+}
+
+.recommend-btn {
+  width: 100%;
+}

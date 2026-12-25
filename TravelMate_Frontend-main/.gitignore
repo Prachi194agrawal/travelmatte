@@ -1,0 +1,7 @@
+# dependencies
+/node_modules
+.env
+
+
+# production build output (npm run build)
+/build

@@ -1,0 +1,4 @@
+/* Global look lives in theme.css (glass theme). Only small helpers here. */
+code {
+  font-family: "SF Mono", Menlo, Monaco, Consolas, "Courier New", monospace;
+}
